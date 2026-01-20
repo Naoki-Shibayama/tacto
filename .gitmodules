@@ -1,0 +1,9 @@
+[submodule "third_patry/attrdict"]
+	path = third_patry/attrdict
+	url = https://github.com/Naoki-Shibayama/AttrDict.git
+[submodule "third_patry/urdfpy"]
+	path = third_patry/urdfpy
+	url = https://github.com/Naoki-Shibayama/urdfpy.git
+[submodule "third_patry/pybulletX"]
+	path = third_patry/pybulletX
+	url = https://github.com/Naoki-Shibayama/pybulletX.git
