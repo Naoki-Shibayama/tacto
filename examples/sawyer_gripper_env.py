@@ -9,12 +9,11 @@ import logging
 import collections
 
 import cv2
-import gym
-from gym.envs.registration import register
+import gymnasium as gym
+from gymnasium.envs.registration import register
 
 import numpy as np
 import pybullet as p
-from attrdict import AttrMap
 from omegaconf import OmegaConf
 
 import pybulletX as px
@@ -120,8 +119,7 @@ class SawyerGripperEnv(gym.Env):
 
         obj_pose = self.obj.get_base_pose()
 
-        return AttrMap(
-            {
+        return {
                 "camera": {"color": cam_color, "depth": cam_depth},
                 "digits": [
                     {"color": color, "depth": depth}
@@ -133,9 +131,8 @@ class SawyerGripperEnv(gym.Env):
                     "orientation": np.array(obj_pose[1]),
                 },
             }
-        )
 
-    def reset(self):
+    def reset(self, seed=None, options=None):
         self.robot.reset()
 
         # Move the object to random location

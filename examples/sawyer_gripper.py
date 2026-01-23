@@ -11,7 +11,7 @@ import functools
 import numpy as np
 import pybullet as p
 
-from gym import spaces
+from gymnasium import spaces
 
 import pybulletX as px
 from pybulletX.utils.space_dict import SpaceDict
